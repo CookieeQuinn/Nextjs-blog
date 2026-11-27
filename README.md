@@ -7,3 +7,22 @@ npm install
 ```
 
 Commit updates to `package-lock.json` when dependencies change.
+
+## Start
+
+Development server (http://localhost:3000):
+
+```sh
+npm run dev
+```
+
+Production:
+
+```sh
+npm run build
+npm start
+```
+
+## Stop
+
+In the terminal that is running the server, press `Ctrl+C`.
